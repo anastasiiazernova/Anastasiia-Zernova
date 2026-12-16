@@ -64,9 +64,8 @@ Anastasiia Zernova</a>
 <button type="button" class="btn" id="tab-book" aria-controls="panel-book" aria-expanded="false">Book a call</button>
 </div>
 <div class="cpanel" id="panel-msg" role="region" aria-labelledby="tab-msg" hidden>
-<form class="cform" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="contact">
-<p class="hp" aria-hidden="true"><label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<form class="cform" name="contact" method="POST" action="https://formspree.io/f/meakzgwq">
+<p class="hp" aria-hidden="true"><label>Leave this field empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 <div class="frow">
 <label>First name *<input name="first_name" required autocomplete="given-name"></label>
 <label>Last name *<input name="last_name" required autocomplete="family-name"></label>
@@ -123,7 +122,17 @@ document.querySelector('.calbox').classList.add('loaded');
 });
 }
 </script>
-<script>(function(){
+<script>
+(function(){
+var f=document.querySelector('form.cform');
+if(f&&window.fetch){f.addEventListener('submit',function(e){
+e.preventDefault();var b=f.querySelector('button[type=submit]');if(b)b.disabled=true;
+var l=document.documentElement.lang||'en',pre=(l==='en'?'':'/'+l);
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
+if(r.ok){location.href=pre+'/thanks.html';}else{throw 0;}}).catch(function(){if(b)b.disabled=false;f.submit();});
+});}
+})();
+(function(){
 var tabs=[document.getElementById('tab-msg'),document.getElementById('tab-book')];
 function panel(t){return document.getElementById(t.getAttribute('aria-controls'));}
 function show(i,keepOpen){tabs.forEach(function(t,j){var on=(i===j)&&(keepOpen||t.getAttribute('aria-expanded')!=='true');t.setAttribute('aria-expanded',on);panel(t).hidden=!on;});}
