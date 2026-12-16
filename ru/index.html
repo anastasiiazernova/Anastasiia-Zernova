@@ -687,7 +687,7 @@ if(sec&&'MutationObserver' in window){new MutationObserver(function(){if(sec.hid
 (function(){
 var f=document.querySelector('form.cform');
 if(f&&window.fetch){f.addEventListener('submit',function(e){
-e.preventDefault();var b=f.querySelector('button[type=submit]');if(b)b.disabled=true;
+e.preventDefault();var b=f.querySelector('button[type=submit]');if(b)b.disabled=true;var _v=function(n){var x=f.querySelector('[name='+n+']');return x&&x.value?x.value.trim():'';};var _s=f.querySelector('input[name=_subject]');if(!_s){_s=document.createElement('input');_s.type='hidden';_s.name='_subject';f.appendChild(_s);}_s.value='ЗАЯВКА С САЙТА anastasiiazernova.com — '+(_v('topic')||'без темы')+' — '+(_v('first_name')+' '+_v('last_name')).trim()+' ['+(document.documentElement.lang||'en').toUpperCase()+']';
 var l=document.documentElement.lang||'en',pre=(l==='en'?'':'/'+l);
 fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){
 if(r.ok){location.href=pre+'/thanks.html';}else{throw 0;}}).catch(function(){if(b)b.disabled=false;f.submit();});
