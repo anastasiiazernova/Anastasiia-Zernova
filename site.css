@@ -516,3 +516,7 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.n5 img:first-child{grid-column:1 / span 2;aspect-ratio:16/10}
 .ncollage.n5 img:nth-child(3){object-position:center 20%}
 .ncollage.lowcrop2 img:nth-child(2){object-position:center 62%}
+
+.ncollage.n4.k4{grid-template-columns:1fr 1fr 1fr}
+.ncollage.n4.k4 img{aspect-ratio:3/4;object-position:center 30%}
+.ncollage.n4.k4 img:last-child{grid-column:1 / span 3;aspect-ratio:16/9;object-position:center 50%}
