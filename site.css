@@ -506,3 +506,7 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .newslist .npost ul{margin:0 0 10px;padding-left:20px;font-size:15px;line-height:1.55}
 .newslist .npost li{padding:2px 0;border:0}
 .newslist .npost a{text-decoration:underline}
+.ncollage.tall{grid-template-columns:.72fr 1fr;grid-template-rows:auto auto}
+.ncollage.tall img{aspect-ratio:4/3;height:auto}
+.ncollage.tall img:first-child{grid-row:1 / span 2;aspect-ratio:auto;height:100%;object-position:center 40%}
+@media (max-width:640px){.ncollage.tall{grid-template-columns:1fr 1fr}.ncollage.tall img:first-child{grid-row:1 / span 2;grid-column:auto}}
