@@ -520,3 +520,7 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.n4.k4{grid-template-columns:1fr 1fr 1fr}
 .ncollage.n4.k4 img{aspect-ratio:3/4;object-position:center 30%}
 .ncollage.n4.k4 img:last-child{grid-column:1 / span 3;aspect-ratio:16/9;object-position:center 50%}
+
+.ncollage.p3,.ncollage.p3.pp{grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto;max-width:760px}
+.ncollage.p3 img,.ncollage.p3 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:auto;height:auto;object-fit:contain}
+@media (max-width:640px){.ncollage.p3 img:first-child{grid-column:auto}}
