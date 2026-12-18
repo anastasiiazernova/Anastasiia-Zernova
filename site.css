@@ -524,3 +524,4 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.p3,.ncollage.p3.pp{grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto;max-width:760px}
 .ncollage.p3 img,.ncollage.p3 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:auto;height:auto;object-fit:contain}
 @media (max-width:640px){.ncollage.p3 img:first-child{grid-column:auto}}
+.newslist .npost ol{margin:0 0 10px;padding-left:22px;font-size:15px;line-height:1.55;list-style:decimal}
