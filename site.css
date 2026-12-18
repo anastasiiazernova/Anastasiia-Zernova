@@ -468,3 +468,16 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .contact .head.single{grid-template-columns:1fr}
 .phead+.contact{padding-top:0}
 .tlx .org{margin-top:2px}
+.newsyear{font-size:22px;margin:36px 0 8px}
+.newslist{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+.newslist li{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.newslist .ndate{margin:0;font-size:14px;font-weight:700;color:var(--mute)}
+.newslist .tag{margin:0 0 4px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.newslist .ntitle{margin:0 0 6px;font-size:17px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.newslist .ntitle a{text-decoration:none}.newslist .ntitle a:hover{text-decoration:underline}
+.newslist .ndesc{margin:0;color:var(--mute);font-size:15px}
+@media (max-width:640px){.newslist li{grid-template-columns:1fr;gap:4px}}
+.newslist .nsrc{margin:6px 0 0;font-size:14px;font-weight:700}
+.newslist .ndesc{margin:0;color:var(--mute);font-size:15px}
+.newslist .nsrc{margin:6px 0 0;font-size:14px;font-weight:700}
+.newslist .nsrc a{text-decoration:underline}
