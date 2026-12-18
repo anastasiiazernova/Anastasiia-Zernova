@@ -498,3 +498,5 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.n2.pp img,.ncollage.n2.pp img:first-child{aspect-ratio:3/4;height:auto}
 .ncollage.n1{grid-template-columns:1fr;grid-template-rows:auto}
 .ncollage.n1 img,.ncollage.n1 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:auto;height:auto}
+.ncollage.n4{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+.ncollage.n4 img,.ncollage.n4 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:3/2;height:auto}
