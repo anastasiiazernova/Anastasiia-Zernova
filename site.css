@@ -494,3 +494,5 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.top img,.ncollage.top img:first-child{grid-row:auto;aspect-ratio:4/3;height:auto}
 .ncollage.top img:first-child{grid-column:1 / span 2;aspect-ratio:16/9}
 .ncollage.top img:last-child{object-position:center 65%}
+.ncollage.n2.pp{grid-template-columns:1fr 1fr;max-width:560px}
+.ncollage.n2.pp img,.ncollage.n2.pp img:first-child{aspect-ratio:3/4;height:auto}
