@@ -500,3 +500,9 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.n1 img,.ncollage.n1 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:auto;height:auto}
 .ncollage.n4{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
 .ncollage.n4 img,.ncollage.n4 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:3/2;height:auto}
+.newslist .npost{margin:12px 0 4px;padding:14px 18px;border-left:3px solid var(--rule);background:rgba(14,34,56,.03);border-radius:0 8px 8px 0;max-width:760px}
+.newslist .npost .nlabel{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.newslist .npost p{margin:0 0 10px;font-size:15px;line-height:1.55}
+.newslist .npost ul{margin:0 0 10px;padding-left:20px;font-size:15px;line-height:1.55}
+.newslist .npost li{padding:2px 0;border:0}
+.newslist .npost a{text-decoration:underline}
