@@ -525,3 +525,9 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .ncollage.p3 img,.ncollage.p3 img:first-child{grid-row:auto;grid-column:auto;aspect-ratio:auto;height:auto;object-fit:contain}
 @media (max-width:640px){.ncollage.p3 img:first-child{grid-column:auto}}
 .newslist .npost ol{margin:0 0 10px;padding-left:22px;font-size:15px;line-height:1.55;list-style:decimal}
+
+.newslist .nvideo{margin:12px 0 4px;max-width:360px}
+.newslist .nvbtn{font:inherit;font-weight:700;padding:12px 18px;border:1px solid var(--rule);border-radius:8px;background:#0e2238;color:#fff;cursor:pointer}
+.newslist .nvnote{margin:8px 0 0;font-size:13px;color:var(--mute);line-height:1.5}
+.newslist .nvideo.on{aspect-ratio:9/16;width:100%}
+.newslist .nvideo iframe{width:100%;height:100%;border:0;border-radius:8px}
