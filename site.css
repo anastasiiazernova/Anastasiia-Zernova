@@ -480,3 +480,7 @@ section.band .secthead .sub{margin-top:2px;font-size:15px}
 .newslist .ntext{margin:0;font-size:15px;line-height:1.5}
 .newslist .nlink{margin:3px 0 0;font-size:14px;font-weight:700;overflow-wrap:anywhere}
 .newslist .nlink a{text-decoration:underline}
+.ncollage{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:1fr 1fr;gap:8px;margin:12px 0 4px;max-width:760px}
+.ncollage img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.ncollage img:first-child{grid-row:1 / span 2;aspect-ratio:3/2}
+@media (max-width:640px){.ncollage{grid-template-columns:1fr 1fr;grid-template-rows:auto auto}.ncollage img:first-child{grid-column:1 / span 2;grid-row:auto}.ncollage img{aspect-ratio:16/10}}
